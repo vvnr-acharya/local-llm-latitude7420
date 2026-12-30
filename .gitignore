@@ -1,0 +1,6 @@
+﻿# Ignore large GGUF model weights & caches
+*.gguf
+*.bin
+models/
+.cache/
+*.log
